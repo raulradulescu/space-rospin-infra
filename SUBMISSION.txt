@@ -1,0 +1,23 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    Space
+Team code:    space
+Members:
+  - Raul Radulescu, raulradulescu
+  - Stefana Ivanik, istef1
+  - Emilia Slavu, eslavu
+  - Sara Nistor, Ceca-beep
+
+Apps repository:   https://github.com/raulradulescu/space-rospin-apps
+Infra repository:  https://github.com/raulradulescu/space-rospin-infra
+
+Live frontend:     https://rospin-ui-space-dev-b25c.politehill-6b168c39.germanywestcentral.azurecontainerapps.io
+Live backend:      https://rospin-api-space-dev-b25c.politehill-6b168c39.germanywestcentral.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/raulradulescu/space-rospin-infra/actions/runs/47188406493
+  backend:    https://github.com/raulradulescu/space-rospin-apps/actions/runs/47186584889
+  frontend:   https://github.com/raulradulescu/space-rospin-apps/actions/runs/47189404774
+
+What did your AI agent change? (one sentence)
+  The AI agent added an NDVI colour legend over the map (frontend/src/components.tsx, App.css), reusing the chart's health bands so the map and chart colours always match.
